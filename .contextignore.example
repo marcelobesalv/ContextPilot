@@ -1,0 +1,47 @@
+# .contextignore — ContextPilot ignore rules
+# Syntax mirrors .gitignore: glob patterns, one per line.
+# Lines starting with '#' are comments.
+# Copy this file to .contextignore in your repository root and customise it.
+
+# ── Secrets & credentials ─────────────────────────────────────────────────
+.env
+.env.*
+secrets/
+credentials/
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# ── Generated / build artefacts ───────────────────────────────────────────
+dist/
+build/
+out/
+coverage/
+*.min.js
+*.min.css
+*.map
+
+# ── Large data files ──────────────────────────────────────────────────────
+data/
+datasets/
+*.csv
+*.parquet
+*.feather
+*.pkl
+*.sqlite
+*.db
+
+# ── Documentation (keep if relevant to your task) ─────────────────────────
+# docs/
+# *.md
+
+# ── Test fixtures (large snapshots) ───────────────────────────────────────
+# tests/fixtures/
+# __snapshots__/
+
+# ── Vendor / third-party copies ───────────────────────────────────────────
+vendor/
+third_party/
