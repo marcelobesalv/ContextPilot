@@ -10,6 +10,7 @@
 
 ContextPilot analyzes your repository, ranks every file by relevance to your current task using Claude AI, and generates an optimized `context.md` bundle that fits inside your LLM's context window — with a one-click web dashboard for visual exploration.
 
+
 ---
 
 ## Architecture
